@@ -1,0 +1,11 @@
+# Configuración de Drift para este proyecto.
+# Se guarda el archivo del esquema inicial para poder compararlo en futuras migraciones.
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          # Fechas legibles ISO-8601 en texto, recomendado para proyectos nuevos.
+          store_date_time_values_as_text: true
+          databases:
+            app_database: lib/database/database.dart

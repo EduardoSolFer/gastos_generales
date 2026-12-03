@@ -1,0 +1,32 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+.idea/
+
+# Node / TypeScript
+node_modules/
+dist/
+*.log
+
+# Editores
+.vscode/
+*.swp
+
+# Datos y respaldos: nunca se versionan
+server/data/*.db
+server/data/*.db-*
+server/data/uploads/
+backups/*
+!backups/.gitkeep
+
+# Secretos
+.env
+*.key
+*.pem
+secrets/
